@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.2.4] - 2026-12-16
+
 ### Fixed
 - Valkey nodes use a required pod anti-affinity instead of a topology spread constraint. While a Kubernetes node was NotReady, the spread constraint allowed two Valkey nodes on the same host, and losing that host cost the Sentinel quorum. A replacement pod now stays Pending until a free host is back (by @HB9HIL)
 
